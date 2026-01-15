@@ -1,0 +1,7 @@
+.containerBg {
+  width: 300px;
+  height: 100%; 
+  background-color: orangered;
+  padding: 20px;
+  border-radius: 10px;
+}
